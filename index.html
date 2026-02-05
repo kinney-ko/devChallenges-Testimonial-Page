@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Testimonial Page | devChallenges.io</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        width: 100%;
+        font-family: "Sora", sans-serif;
+        color: #18181B;
+        background: #FAFAF9;
+      }
+
+      main {
+        min-height: 100vh;
+        width: 80%;
+        max-width: 1138px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2.25rem;
+        align-items: center;
+        margin: 0 auto;
+      }
+
+      .staricon {
+        display: inline-block;
+        font-size: 1.5rem;
+        padding: 10px;
+        height: 45px;
+        background: #F5C044;
+        border-radius: 50%;
+        margin-bottom: 1rem;
+      }
+
+      .title {
+        font-size: 2.25rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .desc {
+        font-size: 1.25rem;
+        line-height: 1.75;
+        margin-bottom: 2rem;
+        color: #52525A;
+      }
+
+      .item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 0.75rem;
+        gap: 0.5rem;
+        color: #52525A;
+      }
+
+      .item > p {
+        font-size: 0.875rem;
+      }
+
+      .review_star {
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+      }
+
+      .box {
+        padding: 30px 40px;
+        background: #fff;
+        width: 357px;
+        border-radius: 10px;
+        box-shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.05);
+      }
+
+      .google_user {
+        align-self: end;
+      }
+
+      .logo {
+        display: inline-block;
+        margin-right: 1rem;
+      }
+
+      .star {
+        margin-bottom: 1.125rem;
+      }
+
+      .user_name {
+        font-size: 1rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+      }
+
+      .review {
+        color:#52525A;
+      }
+
+
+      @media (max-width:1024px) {
+        main {
+          grid-template-columns: 1fr;
+          grid-template-rows: repeat(2, auto);
+          align-items: start;
+          align-content: center;
+        }
+
+        .review_star {
+          width: 70%;
+          justify-self: center;
+        }
+      }
+
+      @media (max-width: 640px) {
+        main {
+          height: auto;
+          width: 100%;
+          padding: 38px 12px;
+          align-content: start;
+        }
+
+        .review_star {
+          width: 100%;
+        }
+
+        .box {
+          width: 100%;
+        }
+      }
+
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="reviewers">
+        <div class="content">
+          <div class="staricon">⭐️</div>
+          <div class="text">
+            <h1 class="title">Reviewers</h1>
+            <p class="desc">Reviewers is where people can access guidelines, checklists, and other tools to assist them in reviewing papers or manuscripts. It provides a structured approach to ensure that the review process is thorough, efficient, and consistent.</p>
+          </div>
+        </div>
+        
+        <div class="list">
+          <div class="item">
+            <img src="resources/Done_ring_round_fill.svg" alt="check-icon">
+            <p>Checklist to Review an Academic Paper</p>
+          </div>
+          <div class="item">
+            <img src="resources/Done_ring_round_fill.svg" alt="check-icon">
+            <p>Peer Review Checklist</p>
+          </div>
+          <div class="item">
+            <img src="resources/Done_ring_round_fill.svg" alt="check-icon">
+            <p>Checklist for Editors, Reviewers, and Authors of SPIE Journals</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="review_star">
+        <div class="box google_user">
+          <div class="star">
+            <img class=logo src="resources/google-png.png" alt="logo">
+            <span class="star_icon">
+              <img src="resources/Star_fill.svg" alt="stat_fill">
+              <img src="resources/Star_fill.svg" alt="stat_fill">
+              <img src="resources/Star_fill.svg" alt="stat_fill">
+              <img src="resources/Star_fill.svg" alt="stat_fill">
+              <img src="resources/Star_fill_gray.svg" alt="stat_grey">
+            </span>
+          </div>
+          <div class="review_content">
+            <p class="user_name">Samantha Lee</p>
+            <p class="review">The checklist ensures that the review process is thorough</p>
+          </div>
+        </div>
+
+        <div class="box meta_user">
+          <div class="star">
+            <img class=logo src="resources/meta-png.png" alt="meta_logo">
+            <span class="star_icon">
+              <img src="resources/Star_fill.svg" alt="stat_fill">
+              <img src="resources/Star_fill.svg" alt="stat_fill">
+              <img src="resources/Star_fill.svg" alt="stat_fill">
+              <img src="resources/Star_fill.svg" alt="stat_fill">
+              <img src="resources/Star_fill.svg" alt="stat_fill">
+            </span>
+          </div>
+          <div class="review_content">
+            <p class="user_name">Rachel Patel</p>
+            <p class="review">I highly recommend the Writecream Business Description</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>
